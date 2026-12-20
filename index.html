@@ -57,6 +57,7 @@
   html.ko .en{display:none;}
   html.ko .ko{display:inline;}
   html.ko .ko{font-family:var(--ko);}
+  html.ko body{word-break:keep-all;overflow-wrap:break-word;}
   html.ko .lead .ko,html.ko p .ko,html.ko li .ko{line-height:1.72;}
 
   a{color:inherit;text-decoration:none;}
@@ -413,7 +414,7 @@
     </h1>
     <p class="lead">
       <span class="en">In regulated industries — finance and insurance first — Vallera builds the component that lets decisions made by <b>AI and rule engines</b> be traced back to their source text, explained, and audited. Built from years of shipping air-gapped LLM systems and measuring how they fail: <b>the LLM generates, deterministic rules verify.</b></span>
-      <span class="ko">발레라는 규제 산업(금융·보험 우선)에서 <b>AI와 룰 엔진이 내린 결정을 원문 근거까지 거슬러 설명·감사할 수 있게 만드는 부품</b>을 만듭니다. 폐쇄망 LLM 시스템을 직접 만들고 그 실패를 측정해 온 경험으로 — <b>생성은 LLM이, 검증은 결정론적 규칙이</b> 맡도록 설계합니다.</span>
+      <span class="ko">발레라는 규제 산업(금융·보험 우선)에서 <b>AI와 룰 엔진이 내린 결정을 원문 근거까지 거슬러 설명·감사할 수 있게 만드는 부품</b>을 만듭니다. 폐쇄망 LLM 시스템을 직접 만들고 그 실패를 측정해 온 경험으로, <b>생성은 LLM이, 검증은 결정론적 규칙이</b> 맡도록 설계합니다.</span>
     </p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">
@@ -502,11 +503,11 @@
         </h2>
         <p class="pull">
           <span class="en">Regulated industries cannot send their most sensitive documents and decisions to someone else's cloud. The prevailing AI stack assumes they will.</span>
-          <span class="ko">규제 산업은 가장 민감한 문서와 의사결정을 남의 클라우드로 보낼 수 없습니다. 그러나 지금의 AI 스택은 그럴 것이라고 전제합니다.</span>
+          <span class="ko">규제 산업은 가장 민감한 문서와 의사결정을 외부 클라우드로 보낼 수 없습니다. 그러나 지금의 AI 스택은 그럴 것이라고 전제합니다.</span>
         </p>
         <p>
           <span class="en">Insurance, finance, construction, manufacturing, energy — the work that matters most lives behind a wall, for good reason: law, liability, and sovereignty. <b>Vallera inverts the default.</b> Instead of sending the data out to the intelligence, we bring the intelligence in to the data.</span>
-          <span class="ko">보험, 금융, 건설, 제조, 에너지 — 가장 중요한 업무는 법·책임·주권이라는 분명한 이유로 벽 안에 존재합니다. <b>발레라는 이 기본 전제를 뒤집습니다.</b> 데이터를 지능이 있는 곳으로 보내는 대신, 지능을 데이터가 있는 곳으로 가져옵니다.</span>
+          <span class="ko">보험·금융·건설·제조·에너지 분야의 가장 중요한 업무는 법·책임·주권이라는 분명한 이유로 벽 안에 존재합니다. <b>발레라는 이 기본 전제를 뒤집습니다.</b> 데이터를 지능이 있는 곳으로 보내는 대신, 지능을 데이터가 있는 곳으로 가져옵니다.</span>
         </p>
         <p>
           <span class="en">Open-weight models. On-premise. Agentic. The result is a system that grows more capable with every interaction — while never crossing the perimeter, and leaving an audit trail behind every decision.</span>
@@ -544,11 +545,11 @@
         <h3><span class="en">Sovereign Agentic RAG</span><span class="ko">주권형 에이전틱 RAG</span></h3>
         <p>
           <span class="en">Hybrid graph-and-vector retrieval with an analytical reasoning layer, running on open-weight models inside a closed network. It goes beyond finding passages — it structures, compares, and delivers explainable judgments a domain expert can defend.</span>
-          <span class="ko">그래프와 벡터를 결합한 하이브리드 검색 위에 분석적 추론 계층을 얹어, 폐쇄망 안의 오픈웨이트 모델로 구동됩니다. 단순히 문단을 찾는 데 그치지 않고 — 구조화하고, 비교하고, 도메인 전문가가 방어할 수 있는 설명 가능한 판단을 내립니다.</span>
+          <span class="ko">그래프와 벡터를 결합한 하이브리드 검색 위에 분석적 추론 계층을 얹어, 폐쇄망 안의 오픈웨이트 모델로 구동됩니다. 단순히 문단을 찾는 데 그치지 않고, 구조화하고 비교하고, 도메인 전문가가 방어할 수 있는 설명 가능한 판단을 내립니다.</span>
         </p>
         <p class="p2">
-          <span class="en">Foundations validated in peer-reviewed research, IEEE&nbsp;COMPSAC&nbsp;2026.</span>
-          <span class="ko">동료 심사 연구로 검증된 기반 — IEEE&nbsp;COMPSAC&nbsp;2026 발표.</span>
+          <span class="en">Peer-reviewed: IEEE&nbsp;COMPSAC&nbsp;2026 paper (Doc2KG Workshop).</span>
+          <span class="ko">동료 심사를 거친 연구: IEEE&nbsp;COMPSAC&nbsp;2026 논문(Doc2KG 워크숍).</span>
         </p>
       </article>
 
@@ -557,11 +558,11 @@
           <rect x="7" y="6" width="19" height="24" rx="2"/><path d="M13 6v24M7 14h6M7 22h6"/>
           <circle cx="27" cy="27" r="7"/><path d="M32 32l4 4"/>
         </svg>
-        <span class="tag">Perception</span>
-        <h3><span class="en">Multimodal Knowledge Graphs</span><span class="ko">멀티모달 지식 그래프</span></h3>
+        <span class="tag">Explanation</span>
+        <h3><span class="en">Explanation &amp; Audit Layer</span><span class="ko">설명·감사 레이어</span></h3>
         <p>
-          <span class="en">Documents are not just text. Tables, charts, blueprints, and formulae become a cross-modal reasoning graph that answers questions plain search cannot — and generalizes across insurance, construction, and engineering.</span>
-          <span class="ko">문서는 텍스트만이 아닙니다. 표·차트·도면·수식이 하나의 교차모달 추론 그래프가 되어 일반 검색이 답할 수 없는 질문에 답하고, 보험·건설·엔지니어링으로 확장됩니다.</span>
+          <span class="en">For every coverage it states the source document and page, whether the product is still sold, whether the clause still exists or has changed, the original wording, and what it could not verify, as a number. No LLM at runtime, so the same input always gives the same result.</span>
+          <span class="ko">보장마다 원문 근거(문서·쪽), 현재 판매 여부, 약관 존속·변경, 지급사유 원문, 그리고 확인하지 못한 범위를 수치로 함께 답합니다. 런타임에 LLM을 쓰지 않아, 같은 입력에는 언제나 같은 결과가 나옵니다.</span>
         </p>
       </article>
 
@@ -574,7 +575,7 @@
         <h3><span class="en">Memory that learns without forgetting</span><span class="ko">잊지 않고 학습하는 메모리</span></h3>
         <p>
           <span class="en">Agents that improve from every interaction, held to a quality gate that keeps memory trustworthy — with provenance behind every fact. Continuous learning without silent corruption.</span>
-          <span class="ko">매 상호작용에서 학습하되, 메모리의 신뢰를 지키는 품질 게이트를 통과한 것만 남깁니다. 모든 사실에 출처를 남겨 — 조용한 오염 없는 지속 학습을 실현합니다.</span>
+          <span class="ko">매 상호작용에서 학습하되, 메모리의 신뢰를 지키는 품질 게이트를 통과한 것만 남깁니다. 모든 사실에 출처를 남겨, 잘못된 기억이 모르는 사이에 쌓이지 않는 지속 학습을 지향합니다.</span>
         </p>
       </article>
 
@@ -588,7 +589,7 @@
         <h3><span class="en">Agentic Physical Simulation</span><span class="ko">에이전틱 물리 시뮬레이션</span></h3>
         <p>
           <span class="en">Autonomous agents that plan, run, verify, and optimize physics simulation — sensing the environment, reasoning about the model, and correcting themselves. A sovereign path for manufacturing and engineering that reduces dependence on foreign solvers.</span>
-          <span class="ko">물리 시뮬레이션을 스스로 계획·수행·검증·최적화하는 자율 에이전트 — 환경을 감지하고, 모델을 추론하고, 스스로 교정합니다. 해외 솔버 의존을 낮추는, 제조·엔지니어링을 위한 주권형 경로입니다.</span>
+          <span class="ko">물리 시뮬레이션을 스스로 계획·수행·검증·최적화하는 자율 에이전트입니다. 환경을 감지하고, 모델을 추론하고, 스스로 교정합니다. 해외 솔버 의존을 낮추는, 제조·엔지니어링을 위한 주권형 경로입니다.</span>
         </p>
       </article>
 
@@ -612,17 +613,17 @@
       <article class="vert reveal">
         <span class="status proven"><span class="en">Proven</span><span class="ko">검증됨</span></span>
         <h3><span class="en">Insurance</span><span class="ko">보험</span></h3>
-        <p><span class="en">Multi-company coverage analysis in a closed network — the anchor domain, validated in peer-reviewed research.</span><span class="ko">폐쇄망에서의 다사(多社) 보장 분석 — 동료 심사로 검증된 기준 도메인.</span></p>
+        <p><span class="en">Multi-company coverage analysis in a closed network — the anchor domain, validated in peer-reviewed research.</span><span class="ko">폐쇄망에서의 다사(多社) 보장 분석. 동료 심사를 거친 기준 도메인입니다.</span></p>
       </article>
       <article class="vert reveal">
         <span class="status extending"><span class="en">Extending</span><span class="ko">확장 중</span></span>
         <h3><span class="en">Engineering &amp; Manufacturing</span><span class="ko">엔지니어링·제조</span></h3>
-        <p><span class="en">Blueprints, specifications, and physics simulation — cross-modal reasoning and a sovereign path away from foreign solvers.</span><span class="ko">도면·사양서·물리 시뮬레이션 — 교차모달 추론과 해외 솔버 의존을 줄이는 주권형 경로.</span></p>
+        <p><span class="en">Blueprints, specifications, and physics simulation: a sovereign path away from foreign solvers.</span><span class="ko">도면·사양서·물리 시뮬레이션: 해외 솔버 의존을 줄이는 주권형 경로.</span></p>
       </article>
       <article class="vert reveal">
         <span class="status extending"><span class="en">Extending</span><span class="ko">확장 중</span></span>
         <h3><span class="en">Rule engines</span><span class="ko">룰 엔진</span></h3>
-        <p><span class="en">Explanations for each rule-execution path of a business rules engine — which rule fired, and which source clause it stands on.</span><span class="ko">비즈니스 룰 엔진의 실행 경로별 설명 — 어떤 룰이 실행됐고, 그 룰이 어느 원문 조항에 근거하는지.</span></p>
+        <p><span class="en">Explanations for each rule-execution path of a business rules engine — which rule fired, and which source clause it stands on.</span><span class="ko">비즈니스 룰 엔진의 실행 경로별 설명. 어떤 룰이 실행됐고, 그 룰이 어느 원문 조항에 근거하는지 보여 줍니다.</span></p>
       </article>
     </div>
   </div>
@@ -668,7 +669,7 @@
       <path d="M8.4 12.2h7.2M9.6 9.4v5.6M12 9.4v5.6M14.4 9.4v5.6" stroke-width="1"/>
     </svg>
     <h2 class="reveal"><span class="en">Build inside the wall.</span><span class="ko">벽 안에서 만들어 갑니다.</span></h2>
-    <p class="reveal"><span class="en">For organizations that have to explain their decisions. Engagements start with a 4–6 week paid pilot — let's talk.</span><span class="ko">결정을 설명해야 하는 조직과 일합니다. 시작은 4–6주 유상 파일럿입니다 — 연락주세요.</span></p>
+    <p class="reveal"><span class="en">For organizations that have to explain their decisions. Engagements start with a 4–6 week paid pilot — let's talk.</span><span class="ko">결정을 설명해야 하는 조직과 일합니다. 시작은 4–6주 유상 파일럿입니다. 편하게 연락주세요.</span></p>
     <a class="mailto reveal" href="mailto:contact@vallera.ai?subject=Vallera%20%E2%80%94%20Inquiry">contact@vallera.ai</a>
   </div>
 </section>
